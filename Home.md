@@ -1,10 +1,32 @@
 # VMの命令セット
 
-TODO
+- exit
+- cp
+- add_ab
+- mult_ab
+- add_sp
+- sub_sp
+- compare
+- jump
+- jump_eq
+- call
+- ret
+- push
+- pop
+- set_vram
+- get_vram
+- _cmt
+- _debug
+
+
+
 
 # アセンブリ
 
 TODO
+
+
+
 
 # VG言語
 
