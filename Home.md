@@ -41,7 +41,7 @@ VM命令とほぼ1対1対応
 - 条件分岐
   - case文
     - fall through なし
-    - 条件式に truthy な式を指定すれば else 句相当になる
+    - 条件式に truthy な式を指定すれば else 節相当になる
 - 反復
   - while文
 - 値の型は符号あり整数のみ
