@@ -52,8 +52,28 @@ func main() {
 
 ## 関数
 
-- 定義・呼び出し
+- 定義
+- 呼び出し
+  - call文
+  - call_set文
 - return
+
+```js
+// 定義
+func foo() {
+}
+
+func add(a, b) {
+  return a + b;
+}
+
+func main() {
+  var x;
+  call foo();             // 呼び出し
+  call_set x = add(1, 2); // 呼び出して返り値を変数に代入
+}
+```
+
 
 ## 条件分岐
 
