@@ -5,7 +5,6 @@
 - add_ab
 - mult_ab
 - add_sp
-- sub_sp
 - compare
 - jump
 - jump_eq
