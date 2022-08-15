@@ -27,9 +27,24 @@ TODO 各命令の説明
 VM命令とほぼ1対1対応
 
 
-
-
 # VG言語
+
+## 予約語
+
+```
+call
+call_set
+case
+func
+return
+set
+var
+when
+while
+_cmt
+_debug
+```
+
 
 ## コメント
 
