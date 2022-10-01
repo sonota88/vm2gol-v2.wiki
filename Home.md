@@ -125,7 +125,6 @@ func main() {
 
 - case 文
   - fall through なし
-  - 条件式をつねに truethy になる式にすれば else 節相当になる
 
 ```js
 func main() {
@@ -134,7 +133,7 @@ func main() {
   case
   when (x == 42) {
     // ...
-  } when (1) { // else
+  } when (1) { // else-equivalent
     // ...
   }
 }
