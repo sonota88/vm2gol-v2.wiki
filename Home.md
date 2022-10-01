@@ -1,3 +1,15 @@
+# 記事
+
+- (2019) [RubyでオレオレVMとアセンブラとコード生成器を2週間で作ってライフゲームを動かした話](https://memo88.hatenablog.com/entry/2019/05/04/232236)
+  - 最初に v1 を作ったときの備忘記事
+- [vm2gol v2 製作メモ](https://memo88.hatenablog.com/entry/2019/05/04/234516)
+  - v2 の製作過程
+- (2020) [Rubyで素朴な自作言語のコンパイラを作った](https://memo88.hatenablog.com/entry/2020/05/04/155425)
+  - パーサまで作った時点の記事
+- (2021) [素朴な自作言語Ruccolaのコンパイラをセルフホストした](https://memo88.hatenablog.com/entry/20210621_selfhosting_simple_compiler)
+  - v2 に機能を加えてセルフホストしたバージョン
+
+
 # VMの命令セット
 
 TODO 各命令の説明
@@ -27,7 +39,9 @@ TODO 各命令の説明
 VM命令とほぼ1対1対応
 
 
-# VG言語
+# mini-ruccola言語
+
+mini-ruccola という名前にする前は VG言語と呼んでいました。
 
 ## 予約語
 
@@ -111,7 +125,7 @@ func main() {
 
 - case 文
   - fall through なし
-  - 条件式に truthy な式を指定すれば else 節相当になる
+  - 条件式をつねに truethy になる式にすれば else 節相当になる
 
 ```js
 func main() {
