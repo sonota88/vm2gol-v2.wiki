@@ -24,11 +24,9 @@
 
 TODO 各命令の説明
 
-- exit
-- cp
-- add_ab
-- mult_ab
-- add_sp
+- mov
+- add
+- mul
 - compare
 - jump
 - jump_eq
@@ -36,6 +34,7 @@ TODO 各命令の説明
 - ret
 - push
 - pop
+- exit
 - set_vram
 - get_vram
 - _cmt
