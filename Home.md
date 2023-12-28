@@ -48,9 +48,9 @@ TODO 各命令の説明
 VM命令とほぼ1対1対応
 
 
-# mini-ruccola言語
+# Mini Ruccola言語
 
-mini-ruccola という名前にする前は VG言語と呼んでいました。
+Mini Ruccola言語という名前にする前は VG言語と呼んでいました。
 
 ## 予約語
 
