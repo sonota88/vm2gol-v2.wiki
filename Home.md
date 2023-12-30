@@ -27,9 +27,9 @@ TODO 各命令の説明
 - mov
 - add
 - mul
-- compare
-- jump
-- jump_eq
+- cmp
+- jmp
+- je
 - call
 - ret
 - push
