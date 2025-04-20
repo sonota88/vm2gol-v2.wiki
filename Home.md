@@ -9,7 +9,7 @@
 - [vm2gol v2 追加機能など](https://memo88.hatenablog.com/entry/vm2gol_v2_additional_features)
   - 後付けの機能。メインブランチにはマージせずブランチでいろいろ試しています。
   - 言語機能の追加: 真偽値リテラル、break など
-  - パーサの代替実装: Racc、Parslet
+  - パーサの代替実装: Racc、Parslet、Lrama
   - 他のターゲット向けの出力: x86_64
 
 ## 関連
